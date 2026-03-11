@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M3TEK | 來頡科技 - 高效能電源管理領導者</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+        
+        body { 
+            background: #f8fafc; 
+            color: #0f172a; 
+            font-family: 'Outfit', 'PingFang TC', sans-serif;
+            letter-spacing: -0.01em;
+        }
+
+        .orange-gradient {
+            background: linear-gradient(135deg, #FF6B00 0%, #FF9E00 100%);
+        }
+
+        .text-orange { color: #FF6B00; }
+        
+        .nav-blur {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(15px);
+        }
+
+        .main-card {
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.04);
+            transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .main-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px -12px rgba(255, 107, 0, 0.12);
+            border-color: rgba(255, 107, 0, 0.2);
+        }
+
+        .btn-primary {
+            background: #FF6B00;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background: #E66000;
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px -5px rgba(255, 107, 0, 0.4);
+        }
+
+        .bg-mesh {
+            background-color: #f8fafc;
+            background-image: radial-gradient(at 0% 0%, rgba(255, 107, 0, 0.05) 0px, transparent 50%),
+                              radial-gradient(at 100% 100%, rgba(59, 130, 246, 0.03) 0px, transparent 50%);
+        }
+    </style>
+</head>
+<body class="bg-mesh">
+
+    <nav class="fixed top-0 w-full z-50 nav-blur">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 orange-gradient rounded-xl flex items-center justify-center text-white font-bold text-xl">M</div>
+                <div class="flex flex-col">
+                    <span class="text-xl font-extrabold tracking-tighter leading-none text-slate-900">M3TEK</span>
+                    <span class="text-[9px] font-bold tracking-[0.2em] text-orange uppercase">來頡科技</span>
+                </div>
+            </div>
+            
+            <div class="hidden lg:flex items-center space-x-10 text-[13px] font-bold text-slate-500 uppercase">
+                <a href="#" class="hover:text-orange transition">製品情報</a>
+                <a href="#" class="hover:text-orange transition">應用技術</a>
+                <a href="#" class="hover:text-orange transition">投資關係</a>
+                <a href="#" class="hover:text-orange transition">關於我們</a>
+            </div>
+
+            <button class="btn-primary px-6 py-2 rounded-full text-xs font-bold uppercase tracking-wider">
+                聯絡專員
+            </button>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-20 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center px-3 py-1 rounded-full bg-orange-50 border border-orange-100 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-orange-500 animate-pulse mr-2"></span>
+                    <span class="text-[10px] font-bold text-orange uppercase tracking-wider">Wi-Fi 7 Power Specialist</span>
+                </div>
+                <h1 class="text-6xl lg:text-7xl font-extrabold text-slate-900 leading-tight mb-8">
+                    高效轉換，<br><span class="text-orange">無盡動能。</span>
+                </h1>
+                <p class="text-lg text-slate-500 leading-relaxed mb-10 max-w-lg">
+                    來頡科技專注於研發最高標準的電源管理 IC，為全球網通領先品牌提供穩定、高效、微型化的解決方案。
+                </p>
+                <div class="flex items-center space-x-6">
+                    <button class="btn-primary px-8 py-4 rounded-2xl font-bold shadow-lg shadow-orange-100">查看產品目錄</button>
+                    <button class="flex items-center space-x-2 font-bold text-slate-700 hover:text-orange transition">
+                        <span>技術白皮書</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="w-full aspect-square rounded-[60px] orange-gradient opacity-10 blur-3xl absolute -z-10"></div>
+                <div class="main-card p-12 rounded-[48px] overflow-hidden relative border-none">
+                    <div class="absolute top-0 right-0 p-8 text-orange opacity-10">
+                        <svg class="w-32 h-32" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L4.5 20.29L5.21 21L12 18L18.79 21L19.5 20.29L12 2Z"/></svg>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-6">核心指標</h3>
+                    <div class="space-y-8">
+                        <div>
+                            <div class="flex justify-between text-xs font-bold mb-2">
+                                <span class="text-slate-400">電源轉換效率</span>
+                                <span class="text-orange">98% Max</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                                <div class="w-[98%] h-full orange-gradient"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-bold mb-2">
+                                <span class="text-slate-400">封裝尺寸縮減</span>
+                                <span class="text-orange">35% Less</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                                <div class="w-[35%] h-full orange-gradient"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 class="text-sm font-black text-orange uppercase tracking-[0.3em] mb-12 text-center">Featured Solutions</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="main-card p-10 rounded-[32px]">
+                <div class="w-12 h-12 rounded-2xl bg-orange-50 flex items-center justify-center text-orange mb-8">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h4 class="text-xl font-bold mb-4">Buck Converters</h4>
+                <p class="text-sm text-slate-400 leading-relaxed mb-8">
+                    高效降壓方案，專為最新 Wi-Fi 7 與 5G 基礎設施優化暫態響應。
+                </p>
+                <div class="h-[1px] w-full bg-slate-100 mb-6"></div>
+                <a href="#" class="text-xs font-bold text-orange uppercase tracking-widest hover:underline">探索規格</a>
+            </div>
+
+            <div class="main-card p-10 rounded-[32px]">
+                <div class="w-12 h-12 rounded-2xl bg-slate-900 flex items-center justify-center text-white mb-8 shadow-lg shadow-slate-200">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                </div>
+                <h4 class="text-xl font-bold mb-4">Power Switches</h4>
+                <p class="text-sm text-slate-400 leading-relaxed mb-8">
+                    具備高精準限流與過壓保護功能，提供系統級的極致安全防護。
+                </p>
+                <div class="h-[1px] w-full bg-slate-100 mb-6"></div>
+                <a href="#" class="text-xs font-bold text-slate-900 uppercase tracking-widest hover:underline">探索規格</a>
+            </div>
+
+            <div class="main-card p-10 rounded-[32px]">
+                <div class="w-12 h-12 rounded-2xl bg-orange-100 flex items-center justify-center text-orange mb-8">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                </div>
+                <h4 class="text-xl font-bold mb-4">PMIC for SSD</h4>
+                <p class="text-sm text-slate-400 leading-relaxed mb-8">
+                    專為 NVMe SSD 緊湊空間設計，極低靜態電流提升存儲裝置壽命。
+                </p>
+                <div class="h-[1px] w-full bg-slate-100 mb-6"></div>
+                <a href="#" class="text-xs font-bold text-orange uppercase tracking-widest hover:underline">探索規格</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 py-20 px-6 text-white overflow-hidden relative">
+        <div class="absolute right-0 bottom-0 opacity-10 translate-x-1/4 translate-y-1/4">
+            <h2 class="text-[200px] font-black leading-none">M3T</h2>
+        </div>
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between relative z-10">
+            <div class="max-w-xs mb-10 md:mb-0">
+                <div class="text-3xl font-black mb-6">M3TEK</div>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    致力於綠能科技，透過精準的功率控制，減少每一分能源損耗。
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-16">
+                <div class="flex flex-col space-y-4">
+                    <span class="text-orange text-[10px] font-bold tracking-[0.2em] uppercase">技術支援</span>
+                    <a href="#" class="text-sm text-slate-400 hover:text-white transition">產品選型</a>
+                    <a href="#" class="text-sm text-slate-400 hover:text-white transition">模擬工具</a>
+                </div>
+                <div class="flex flex-col space-y-4">
+                    <span class="text-orange text-[10px] font-bold tracking-[0.2em] uppercase">關於我們</span>
+                    <a href="#" class="text-sm text-slate-400 hover:text-white transition">公司概況</a>
+                    <a href="#" class="text-sm text-slate-400 hover:text-white transition">人才招募</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
